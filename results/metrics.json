@@ -1,0 +1,28 @@
+{
+  "seed": 41,
+  "subjects_train_valid_test": [
+    100,
+    30,
+    30
+  ],
+  "models": {
+    "texture_logistic": {
+      "auroc": 0.9122222222222222,
+      "average_precision": 0.9048888486397477,
+      "threshold": 0.42248437097632235,
+      "tn": 66,
+      "fp": 24,
+      "fn": 8,
+      "tp": 82
+    },
+    "pixel_mlp": {
+      "auroc": 0.9982716049382716,
+      "average_precision": 0.9983005472633718,
+      "threshold": 0.9114495515823364,
+      "tn": 89,
+      "fp": 1,
+      "fn": 6,
+      "tp": 84
+    }
+  }
+}
